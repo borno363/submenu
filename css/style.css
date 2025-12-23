@@ -1,0 +1,95 @@
+/*common css start*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: 0;
+}
+body{
+    font-family: 'Open Sans','sans-self';
+    font-family: 'open sans' 'Roboto';
+}
+a{
+    text-decoration: none;
+}
+.container{
+    width: 1170px;
+    margin: auto;
+}
+img{
+    display: inline-block;
+}
+.row{
+    display: flex;
+    flex-wrap: wrap;
+}
+ul{
+    list-style-type: none;
+}
+.info h2{
+    color: #566366;
+    font-size: 46px;
+    font-weight: 800;
+    text-transform: uppercase;
+    padding-top: 98px;
+}
+.info p{
+    color: #566366;
+    font-size: 16px;
+    padding-top: 15px;
+    margin: 0 auto;
+}
+.info p b{
+    font-size: 23px;
+    font-weight: 800;
+}
+.gpa{
+    background-color: #2ecc71;
+    text-align: center;
+    color: white;
+    width: 12%;
+    text-transform: uppercase;
+}
+/*common css end*/
+
+/*nav section atart*/
+nav{
+    background-color: #252d2f;
+    text-align: justify;
+    position: sticky;
+    top: 0;
+    z-index: 999999999999;
+}
+nav div.row{
+    align-items: center;
+}
+nav.logo{
+    width: 15%;
+}
+nav div.menu{
+    width: 80%;
+}
+nav div .menu ul{
+    justify-content: flex-end;
+}
+nav div .menu ul li a{
+    font-size: 12px;
+    text-transform: uppercase;
+    color: white;
+    padding: 26px 25px;
+    display: inline-block;
+    transition: 0.8s;
+}
+nav div .menu ul li a:hover,
+nav div .menu ul li a.active{
+    color: #2ecc71;
+}
+nav div .menu ul li{
+    position: relative;
+    transition: 0.35s;
+}
+.submenu{
+    position: absolute;
+    background-color: #252d2f;
+}
+/*nav section end*/
